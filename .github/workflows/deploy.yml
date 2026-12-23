@@ -1,0 +1,14 @@
+name: Deploy Pages
+on: [push, workflow_dispatch]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -s -X POST -d "" "https://api.cloudflare.com/client/v4/pages/webhooks/deploy_hooks/f896b45a-bc36-49c6-ab00-e5a3b889606c"
+
+
+
+
+
+
+
